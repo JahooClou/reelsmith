@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.1 (2026-12-02)
+
+- designsmith is now the main design skill; caption and title typography, colour and placement
+  follow its principles. SKILL.md says so. No script changes.
+
 ## 2.2.0 (2026-11-26)
 
 Checking the result, not only the plan, and matching a reference's pace.

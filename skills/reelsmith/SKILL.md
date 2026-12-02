@@ -250,7 +250,9 @@ What is done here depends on the delivery answer.
 - **Colour.** For a render: per-shot balance plus one shared look (`balance.py`,
   `reel-color` skill). For an XML: grade values go into markers; colour is the
   editor's job in the suite.
-- **Text and captions.** Social: a hook card, a few short cards, burnt-in only if
+- **Text and captions.** Their typography, colour and placement follow **designsmith**, the
+  main design skill (hierarchy, measure, one accent, value contrast over the picture).
+  Social: a hook card, a few short cards, burnt-in only if
   asked; keep them off faces and inside the platform's interface margins. Long-form:
   lower thirds and a title. Render text plates with `captions.py` (correct font
   weights), or hand the text over with timings. To keep burnt-in text off faces,
