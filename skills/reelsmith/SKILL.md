@@ -22,6 +22,12 @@ An editor's skill. The job is the cut: the right moments, in an order that means
 something, on a rhythm the viewer feels. Everything else (logging, music, reframing,
 colour, captions, delivery) serves that.
 
+**Editing craft comes from editsmith, the main editing-craft skill: load it first.** Cut
+points, shot size and angle across a cut, continuity, rhythm, sound, performance and what to
+cut out are decided there; this skill turns them into a cut from the originals. Its hard
+rule: never two wides or two drone shots across a cut. Where a general craft rule here
+disagrees with editsmith, editsmith wins; the measured beat-edit rules in `craft.md` stand.
+
 It works from **camera originals**, always. The edit list points at the original
 files, the render cuts from them, and the Premiere XML links them with in and out
 points, so an editor can slide any cut against the full take.
@@ -123,6 +129,8 @@ start of the clip + what happens`, and mark:
 - **sound events**: a shout, a whistle, a crowd roar, a clap
 - **outcome**: finish line, clock, medal, embrace, team photo
 - **slow-motion candidates**: high-rate originals with motion worth stretching
+- **size and kind of every candidate**: `els ls mls ms mcu cu ecu` and drone, gimbal,
+  hand, static (editsmith `plan-format.md`), so the order can be checked before cutting
 
 Then scan the stretches you will use densely, and check the actual in-point:
 
@@ -155,7 +163,10 @@ Then the shape, by edit type:
   drop or chorus = the peak and its payoff, break = a face or a held moment, last
   chorus = everyone, outro = the closing image.
 
-In both, `craft.md` rules apply. The ones editors notice first:
+In both, `craft.md` and editsmith's rules apply. The ones editors notice first:
+
+- **Change size clearly at every cut.** Never two wides or two drone shots in a row;
+  put a medium or close shot between them, or keep one (editsmith `shot-size.md`).
 
 - **Show where it happens, early.** An establishing shot (drone, wide, sign) in the
   first seconds orients the viewer. It does not have to be the very first shot: a
@@ -187,6 +198,16 @@ Load `references/music.md`. Three cases:
 ---
 
 ## 6. Cut
+
+Before rendering or writing the XML, check the order (sizes and kinds in each clip's
+fields or as `[mcu gimbal]` tags in its note):
+
+```bash
+py -I <editsmith>/skills/editsmith/scripts/plancheck.py edl.json
+```
+
+Fix every must-fix (double wides, double drones, jump cuts) before going on.
+`<editsmith>` is the installed editsmith plugin's folder.
 
 Write the edit list (`references/edl.md`): each clip names its original (`src`),
 the in-point in seconds from the start of that file, and its length. For a beat
@@ -355,6 +376,7 @@ leaves open.
 ## References
 
 - `references/craft.md`: cutting rules, rhythm, transitions, punch-ins, speed, sound
+- editsmith (separate plugin): the editing-craft rules and checklists, and `plancheck.py`
 - `references/shortform.md`: hooks, retention, loops, captions, platform margins
 - `references/longform.md`: YouTube and Vimeo structure, pacing, chapters
 - `references/music.md`: beat vs story edit, pace and tempo, generating with soundsmith, cutting a track

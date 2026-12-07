@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0 (2026-12-07)
+
+- editsmith is now the main editing-craft skill: SKILL.md says to load it first, the log labels
+  every candidate's size and camera kind, the structure step adds the gradation rule (never two
+  wides or two drone shots across a cut), and the cut step runs editsmith's `plancheck.py` on
+  `edl.json` before rendering. `craft.md` notes the owner's new rule against the two-drone opening.
+
 ## 2.2.1 (2026-12-02)
 
 - designsmith is now the main design skill; caption and title typography, colour and placement

@@ -45,7 +45,9 @@ a working editor's re-edit of a reelsmith cut and are measured, not assumed; see
 - **Establish the place early. (editor)** A drone or wide shot of the venue in the
   opening seconds tells the viewer where they are. It need not be shot 1: a hook can
   come first, then the place. The editor opened on 4.2 s and 3.7 s of drone, then the
-  hook.
+  hook. Since 7 Dec 2026 the owner rules out two drone or two wide shots back to back:
+  keep one, or put a ground shot of a different size between them (editsmith
+  `shot-size.md`; `plancheck.py` flags it).
 - **Escalate.** Each section should hit harder than the last. Order by intensity,
   not by the timetable, as long as the order makes no false claim (do not cut a
   medal before the race it was won in if the film says it is the same person).
