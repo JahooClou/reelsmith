@@ -70,6 +70,16 @@ that from happening again.
   faces she can hold, and eyes looking back.
 - **Juxtaposition makes meaning** (Rabiger). Know what each adjacent pair implies, and
   never let a pair assert cause or simultaneity that did not happen.
+- **Make scene changes read** (Cutting 2014). Viewers mark a new event when place,
+  people or time change, and agree more the more of the three change at once. A new
+  scene that keeps the same person in the same place a little later needs a second
+  change, a sound transition or a title; a cut inside a scene that changes both place
+  and person reads as a new scene. Label `place` and `subject` in the plan and
+  editsmith's `plancheck.py` checks it (`perception.md` §6).
+- **Interviews: no ping-pong** (Murch, via Ronfard 2021). Cutting to whoever speaks on
+  every change is predictable. Let answers run over the listener, hold reactions, and
+  make the person the moment is about the biggest in frame (the Hitchcock principle,
+  editsmith `directing.md` §6).
 
 ## 5. Sound is half the picture
 
@@ -170,6 +180,9 @@ that from happening again.
 - Michael Rabiger, *Directing the Documentary*: editing as second directing, shot
   duration by attention, juxtaposition.
 - Walter Murch, *In the Blink of an Eye*: rule of six.
+- editsmith (`perception.md`, `pacing.md`, `directing.md`, `sources.md`): research on
+  eye trace, scene segmentation (Cutting 2014), shot-length statistics and directing
+  for the edit (Ronfard 2021).
 - Kate Amend, interview in *International Documentary* (IDA), "A Cut Above": character
   moments, music restraint, found music, holding archival faces.
 - Kim Roberts, Filmmaker Magazine (2017) on *Unrest*; IDA Doc U panel "Shaping Reality"

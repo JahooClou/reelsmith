@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.4.0 (2026-12-09)
+
+Research from editsmith 1.1.0 carried into the edit, with pointers back to editsmith.
+
+- `pace.py` also prints the median shot and the log spread of shot lengths (the shape of the
+  pace: shot lengths follow a log-normal curve; under about 0.3 is close to a metronome), and
+  compares them with the reference.
+- `craft.md` §2: the shape of the lengths, not only the mean; narrative wides run longer than
+  close-ups, but in beat edits length goes to faces being read.
+- `documentary.md` §4: scene changes read when place, people or time change (Cutting 2014);
+  no ping-pong in interviews; the person the moment is about is the biggest in frame.
+- `shortform.md`: cards land a few frames after a cut or where the eye already is (Loschky et
+  al. 2015); pace matching includes median and log spread.
+- SKILL.md: phone deliverables want closer framings, not only narrower ones; reframes keep the
+  eyes in place across a cut and step between framings instead of drifting linearly.
+
 ## 2.3.0 (2026-12-07)
 
 - editsmith is now the main editing-craft skill: SKILL.md says to load it first, the log labels

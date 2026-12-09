@@ -10,7 +10,12 @@ A contact sheet shows a reference's look, not its pace. This measures the pace:
   hits/s         anything new on screen per second: a cut, a flash, a punch-in, a whip,
                  a graphic slamming in. Read as the frame changing far more than the
                  frames around it.
-  avg shot       average shot length in seconds
+  avg shot       average shot length in seconds (ASL)
+  median shot    the typical shot; below the ASL, since shot lengths are skewed
+  log spread     standard deviation of ln(shot length). With the ASL it is the
+                 signature of an editing style (shot lengths follow a log-normal
+                 curve, Salt). Under about 0.3 the cut is close to a metronome.
+                 See editsmith references/pacing.md.
   longest still  the longest stretch with no hit at all, and where it is. The
                  number viewers feel as "it dragged"
   first hit      when the first thing changes
@@ -88,10 +93,17 @@ def measure(path):
     gaps = [(b - a, a) for a, b in zip(marks, marks[1:])]
     still, still_at = max(gaps)
     shots = len(cuts) + 1
+    bounds = [0.0] + cuts + [dur]
+    lens = np.array([b - a for a, b in zip(bounds, bounds[1:]) if b - a > 0])
+    med = float(np.median(lens)) if len(lens) else None
+    spread = float(np.std(np.log(lens))) if len(lens) > 2 else None
     return dict(file=os.path.basename(path), duration=round(dur, 2), fps=round(fps, 3),
                 cuts=len(cuts), hits=len(hits),
                 cuts_per_s=round(len(cuts) / dur, 2), hits_per_s=round(len(hits) / dur, 2),
-                avg_shot=round(dur / shots, 2), longest_still=round(still, 2),
+                avg_shot=round(dur / shots, 2),
+                median_shot=round(med, 2) if med is not None else None,
+                log_spread=round(spread, 2) if spread is not None else None,
+                longest_still=round(still, 2),
                 longest_still_at=round(still_at, 2),
                 first_hit=round(hits[0], 2) if hits else None,
                 cut_times=[round(t, 2) for t in cuts], hit_times=[round(t, 2) for t in hits])
@@ -118,8 +130,10 @@ def sheet(ff, path, out):
 
 
 ROWS = [("duration", "s"), ("cuts_per_s", ""), ("hits_per_s", ""), ("avg_shot", "s"),
+        ("median_shot", "s"), ("log_spread", ""),
         ("longest_still", "s"), ("first_hit", "s"), ("words_per_s", ""), ("first_word", "s")]
-COMPARE = {"cuts_per_s", "hits_per_s", "avg_shot", "longest_still", "words_per_s"}
+COMPARE = {"cuts_per_s", "hits_per_s", "avg_shot", "median_shot", "log_spread", "longest_still",
+           "words_per_s"}
 
 
 def table(results):

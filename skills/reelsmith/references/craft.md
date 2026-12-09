@@ -29,6 +29,14 @@ a working editor's re-edit of a reelsmith cut and are measured, not assumed; see
   eight beats. The editor's re-edit: 35 of 68 shots are one or two beats long, 13
   three beats, 12 four beats, and a handful of holds of 6 to 15 beats on faces,
   embraces and the closing image. Mean shot 1.44 s.
+- **The shape of the lengths, not only the mean.** Shot lengths in edited film
+  follow a skewed, log-normal curve: mostly short, a few long holds, the median below
+  the mean (Salt; editsmith `pacing.md`). The editor's re-edit above has that shape.
+  `plancheck.py` prints the ASL, median and log spread of an `edl.json`, `pace.py` of
+  a rendered file; a log spread under about 0.3 is close to a metronome. In narrative
+  film wides run longer than close-ups on average (Cutting and Candan 2015); in a
+  beat edit the editor's rule holds: length goes to faces being read, not to wide
+  action.
 - **A flurry before a drop.** Three to six one-beat shots of the same kind of
   action, then the drop on the strongest shot.
 - **Hold where the face is still being read.** Exhaustion, joy and embraces get

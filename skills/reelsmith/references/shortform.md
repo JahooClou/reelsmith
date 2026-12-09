@@ -68,7 +68,8 @@ They are measured separately.
   they land.
 - **The pace:** `pace.py reference.mp4 --words --sheet ref.jpg`. Hits per second
   (anything new on screen: a cut, a flash, a punch-in, a whip, a graphic), cuts per
-  second, the longest stretch with nothing new, words per second and when the first
+  second, average and median shot and the log spread of shot lengths (the shape of
+  the pace, editsmith `pacing.md`), the longest stretch with nothing new, words per second and when the first
   word lands. The 6 fps sheet of the first six seconds shows what lands on which word
   in the hook.
 - **The match:** render a draft and run `pace.py reference.mp4 ours.mp4`. Hits per
@@ -108,6 +109,10 @@ Ways to loop:
   current figure for how many viewers watch muted, so do not quote one; design for
   mute anyway.
 - One job per card: identify, state one fact, bridge, or give the outcome.
+- **[research]** Let a card land a few frames after a picture cut, or where the eye
+  already is. Viewers' gaze scatters at a cut and re-converges about a third of a
+  second later (Loschky et al. 2015, editsmith `perception.md` §4), so text that
+  appears on the cut frame elsewhere in the picture is read late.
 - About three to eight words a line, held long enough to read twice. Never on a
   face: measure the faces on a clean render and let `captions.py --faces` place the
   plates; `qc.py` fails any plate that still touches one.

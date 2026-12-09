@@ -104,7 +104,9 @@ only when the originals do not exist, and say so (`premiere_xml.py` refuses one
 without `--allow-derived`).
 
 Compute the reframe before promising it. UHD 16:9 to 9:16 is a 1215×2160 window,
-plenty of pixels; the limit is composition. 9:16 originals into 16:9 do not work
+plenty of pixels; the limit is composition. A phone screen wants closer framings,
+not only narrower ones: a wide that reads on a cinema screen becomes a medium on a
+phone (editsmith `directing.md` §11). 9:16 originals into 16:9 do not work
 without a design decision (a blurred fill, a split screen, a graphic frame), so say
 so at the gate.
 
@@ -267,7 +269,11 @@ sheets. Expect changes; that is the job.
 What is done here depends on the delivery answer.
 
 - **Reframe** (`cx`, `cy`, `z`): one subject per frame, eyes in the upper third.
-  The same window is used by the render and written into the XML as Motion.
+  The same window is used by the render and written into the XML as Motion. Across a
+  cut, keep the main person's eyes near the same place in the frame unless the jump
+  is designed (`x` in editsmith's plan format). A reframe that moves keeps everyone in
+  it whole, and steps between framings with holds instead of one linear drift
+  (editsmith `directing.md` §11).
 - **Colour.** For a render: per-shot balance plus one shared look (`balance.py`,
   `reel-color` skill). For an XML: grade values go into markers; colour is the
   editor's job in the suite.
