@@ -119,3 +119,13 @@ a working editor's re-edit of a reelsmith cut and are measured, not assumed; see
   under the music's final hit.
 - **One job per card**, inside the platform's interface margins (`shortform.md`),
   never on a face.
+
+## 8. Impacts without plug-ins (from motionsmith's bundle study, 18 Dec 2026)
+
+- **Camera knock**: a one-frame jolt (3 px up, 0.2 degrees) rung out by an inertial-bounce
+  expression, which decays in about half a second. Motion Tile with mirrored edges hides the
+  borders. motionsmith recipe `kick-wobble`.
+- **One-framers**: one or two frames of a look on the beat, then the clean shot (editsmith
+  `pacing.md` §8). motionsmith recipes `one-framer`, `exposure-flash`, `threshold-reveal`.
+- **Footage sharpening**: Sharpen around 35 plus Unsharp Mask around 20 at a large radius (about
+  60) lifts local contrast without edge halos (recipe `crisp`).

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.5.0 (18 Dec 2026)
+
+- `shortform.md`: explainer and collage reels (pace, one camera per shot, the finishing stack,
+  boiling captions on a pad, one-frame hits), from motionsmith's EarnEdits study.
+- `craft.md` §8: impacts without plug-ins (camera knock, one-framers, footage sharpening), with the
+  motionsmith recipes that build them.
+
 ## 2.4.0 (2026-12-09)
 
 Research from editsmith 1.1.0 carried into the edit, with pointers back to editsmith.

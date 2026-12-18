@@ -132,3 +132,21 @@ Ways to loop:
 Aim each piece at one job: reach (works for strangers), community (rewards
 insiders), proof (a number or moment that settles it), or conversion (one action).
 A slate where every piece does the same job is one idea in five versions.
+
+## Explainer and collage reels (measured, 18 Dec 2026)
+
+For reels built from stills, cut-outs and type rather than footage (the EarnEdits style; full
+study in motionsmith `earnedits.md`, pacing in editsmith `pacing.md` §8):
+
+- **Pace**: 22-45 cuts a minute, medians 0.6-2.4 s. Nothing stands still past about a second;
+  keep 80-90 % of the frame changing.
+- **One camera per shot**: slam in about 1.3 s fast-start, hold, throw out about 0.65 s
+  accelerating into the cut. The next shot is already slamming in.
+- **A finishing stack over everything but the captions**: grunge and halftone scans, a 16 fps
+  stepped look mixed at 64 % with the live picture (stop motion without strobe), soft frame
+  edges, a vignette and a little noise.
+- **Captions**: one to three words per card, cut on the words, letters boiling (jitter a
+  couple of pixels a few times a second) on a soft dark pad for reading. Two faces: a plain
+  sans for the running words, an italic serif for names and asides.
+- **Hits**: one-frame looks on the beat (invert, tint, exposure flash), a camera knock that
+  rings out by itself, cuts landing on the beat mark or one frame after.
